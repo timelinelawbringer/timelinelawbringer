@@ -15,10 +15,10 @@
     $\color{bf8641}{\text{ ⠀ ⠀ no dni⠀⠀⫶⠀⠀c+h freely}}$<br>
     $\color{845e2f}{\text{⠀estj⠀lie-ni⠀sx/sp⠀7w6⠀741}}$<br>
     $\color{bf8641}{\text{ ⠀ ⠀ elvf³³²³⠀melchol⠀rluai}}$<br></th>
-    <th><img src="https://files.catbox.moe/gox7d7.gif" width="200" alt="me lol"></th>
+    <th><img src="https://files.catbox.moe/yx9er9.gif" width="200" alt="me lol"></th>
   </tr>
   <tr>
-    <td><img src="https://files.catbox.moe/gox7d7.gif" width="200" alt="the other me"></td>
+    <td><img src="https://files.catbox.moe/jcadco.gif" width="200" alt="me again"></td>
     <th align="left">$\color{bf8641}{\text{·⠀}}$ $\color{845e2f}{\text{──⠀}}$ $\color{bf8641}{\text{interests}}$ $\color{845e2f}{\text{ ⠀⫶}}$<br> 
     $\color{845e2f}{\text{cookierun⠀-}}$ $\color{bf8641}{\text{⠀tbd﹐sno﹐dragons}}$<br>
     $\color{845e2f}{\text{amongus⠀-}}$ $\color{bf8641}{\text{⠀show﹐vsimp﹐roda}}$<br>
