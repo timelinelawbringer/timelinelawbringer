@@ -1,5 +1,3 @@
-<div align="center">
-
-<img src="https://files.catbox.moe/f3cecg.gif" width="500" alt="me">
-
+<div align="left">
+<img src="https://files.catbox.moe/f3cecg.gif" width="300" alt="me">
 </div>
