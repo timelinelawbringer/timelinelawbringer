@@ -10,11 +10,11 @@
     <th align="left">$\color{bf892b}{\text{ havie / ask ⠀ ⠀⫶ ⠀⠀ she it pref}}$<br> 
     $\color{b74747}{\text{⠀⠀⠀  ⠀7teen⠀﹐⠀-15 iwc}}$<br>
     $\color{bf892b}{\text{ bpd audhd .. please be patient}}$<br>
-    $\color{b74747}{\text{ ⠀⠀   croi ﹠ tk kin ﹐ dbls ok}}$<br>
+    $\color{b74747}{\text{ ⠀⠀   sgc fictkin ﹐ doubles ok}}$<br>
     $\color{bf892b}{\text{ genderfloren⠀lesbian⠀aroace}}$<br>
     $\color{b74747}{\text{ ⠀ ⠀ no dni⠀⠀⫶⠀⠀c+h freely}}$<br>
-    $\color{bf892b}{\text{⠀estj⠀lie-ni⠀sx/sp⠀7w6⠀741}}$<br>
-    $\color{b74747}{\text{ ⠀ ⠀ elvf³³²³⠀melchol⠀rluai}}$<br></th>
+    $\color{bf892b}{\text{⠀estj⠀lie-ni⠀sx/sp⠀6w7⠀641}}$<br>
+    $\color{b74747}{\text{ ⠀ ⠀ levf³³²³⠀melchol⠀rluei}}$<br></th>
     <th><img src="https://files.catbox.moe/yx9er9.gif" width="200" alt="me lol"></th>
   </tr>
   <tr>
