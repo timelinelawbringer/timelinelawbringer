@@ -11,7 +11,7 @@
     $\color{b74747}{\text{⠀⠀⠀  ⠀7teen⠀﹐⠀-15 iwc}}$<br>
     $\color{bf892b}{\text{ bpd audhd .. please be patient}}$<br>
     $\color{b74747}{\text{ ⠀⠀   sgc fictkin ﹐ doubles ok}}$<br>
-    $\color{bf892b}{\text{ genderfloren⠀lesbian⠀aroace}}$<br>
+    $\color{bf892b}{\text{⠀kingender⠀neptunic⠀aroace}}$<br>
     $\color{b74747}{\text{ ⠀ ⠀ no dni⠀⠀⫶⠀⠀c+h freely}}$<br>
     $\color{bf892b}{\text{⠀estj⠀lie-ni⠀sx/sp⠀6w7⠀641}}$<br>
     $\color{b74747}{\text{ ⠀ ⠀ levf³³²³⠀melchol⠀rluei}}$<br></th>
