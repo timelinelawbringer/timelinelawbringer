@@ -8,25 +8,25 @@
   </tr>
   <tr>
     <th align="left">$\color{845e2f}{\text{ havie / ask ⠀ ⠀⫶ ⠀⠀ she it pref}}$<br> 
-    $\color{bf8641}{\text{⠀⠀⠀  ⠀7teen⠀﹐⠀-15 iwc}}$<br>
+    $\color{b74747}{\text{⠀⠀⠀  ⠀7teen⠀﹐⠀-15 iwc}}$<br>
     $\color{845e2f}{\text{ bpd audhd .. please be patient}}$<br>
-    $\color{bf8641}{\text{ ⠀⠀   croi ﹠ tk kin ﹐ dbls ok}}$<br>
+    $\color{b74747}{\text{ ⠀⠀   croi ﹠ tk kin ﹐ dbls ok}}$<br>
     $\color{845e2f}{\text{ genderfloren⠀lesbian⠀aroace}}$<br>
-    $\color{bf8641}{\text{ ⠀ ⠀ no dni⠀⠀⫶⠀⠀c+h freely}}$<br>
+    $\color{b74747}{\text{ ⠀ ⠀ no dni⠀⠀⫶⠀⠀c+h freely}}$<br>
     $\color{845e2f}{\text{⠀estj⠀lie-ni⠀sx/sp⠀7w6⠀741}}$<br>
-    $\color{bf8641}{\text{ ⠀ ⠀ elvf³³²³⠀melchol⠀rluai}}$<br></th>
+    $\color{b74747}{\text{ ⠀ ⠀ elvf³³²³⠀melchol⠀rluai}}$<br></th>
     <th><img src="https://files.catbox.moe/yx9er9.gif" width="200" alt="me lol"></th>
   </tr>
   <tr>
     <td><img src="https://files.catbox.moe/jcadco.gif" width="200" alt="me again"></td>
-    <th align="left">$\color{bf8641}{\text{·⠀}}$ $\color{845e2f}{\text{──⠀}}$ $\color{bf8641}{\text{interests}}$ $\color{845e2f}{\text{ ⠀⫶}}$<br> 
-    $\color{845e2f}{\text{cookierun⠀-}}$ $\color{bf8641}{\text{⠀tbd﹐sno﹐dragons}}$<br>
-    $\color{845e2f}{\text{amongus⠀-}}$ $\color{bf8641}{\text{⠀show﹐vsimp﹐roda}}$<br>
-    $\color{845e2f}{\text{utdr⠀-}}$ $\color{bf8641}{\text{⠀the mikes ﹠ spamtenna}}$<br>
-    $\color{845e2f}{\text{typology⠀-}}$ $\color{bf8641}{\text{⠀mainly py ﹠ socio}}$<br>
-    $\color{845e2f}{\text{dw⠀-}}$ $\color{bf8641}{\text{⠀ghostsibs ﹠ the lethals}}$<br>
-    $\color{bf8641}{\text{·⠀}}$ $\color{845e2f}{\text{──⠀}}$ $\color{bf8641}{\text{extra info}}$ $\color{845e2f}{\text{ ⠀⫶}}$<br>
-    $\color{845e2f}{\text{i dont support qwel﹠dont play dw}}$<br></th>
+    <th align="left">$\color{b74747}{\text{·⠀}}$ $\color{845e2f}{\text{──⠀}}$ $\color{b74747}{\text{interests}}$ $\color{845e2f}{\text{ ⠀⫶}}$<br> 
+    $\color{845e2f}{\text{cookierun⠀-}}$ $\color{b74747}{\text{⠀tbd﹐sno﹐dragons}}$<br>
+    $\color{845e2f}{\text{amongus⠀-}}$ $\color{b74747}{\text{⠀show﹐vsimp﹐roda}}$<br>
+    $\color{845e2f}{\text{utdr⠀-}}$ $\color{b74747}{\text{⠀the mikes ﹠ spamtenna}}$<br>
+    $\color{845e2f}{\text{typology⠀-}}$ $\color{b74747}{\text{⠀mainly py ﹠ socio}}$<br>
+    $\color{845e2f}{\text{dw⠀-}}$ $\color{b74747}{\text{⠀ghostsibs ﹠ the lethals}}$<br>
+    $\color{b74747}{\text{·⠀}}$ $\color{845e2f}{\text{──⠀}}$ $\color{b74747}{\text{extra info}}$ $\color{845e2f}{\text{ ⠀⫶}}$<br>
+    $\color{b74747}{\text{i dont support qwel﹠dont play dw}}$<br></th>
   </tr>
   <tr>
     <th colspan="2">$\color{d88a0d}{\text{❝⠀}}$ $\color{dbb220}{\text{Boooring⠀}}$ $\color{d88a0d}{\text{. . .⠀Let⠀}}$ $\color{dbb220}{\text{us⠀}}$ $\color{d88a0d}{\text{travel⠀elsewhere⠀.⠀❞}}$</th>
