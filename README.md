@@ -1,6 +1,6 @@
 <div align="center">
   
-![](https://hits.sh/github.com/croistime/croistime.svg?style=flat-square&label=tbd%20employees&extraCount=899&color=d88a0d&labelColor=845e2f)
+[![Hits](https://hits.sh/github.com/timelinelawbringer/timelinelawbringer.svg?style=flat-square&label=tbd%20employees&extraCount=1271&color=a57600&labelColor=890000)](https://hits.sh/github.com/timelinelawbringer/timelinelawbringer/)
 
 <table>
   <tr>
@@ -15,7 +15,7 @@
     $\color{bf8641}{\text{ ⠀ ⠀ no dni⠀⠀⫶⠀⠀c+h freely}}$<br>
     $\color{845e2f}{\text{⠀estj⠀lie-ni⠀sx/sp⠀7w6⠀741}}$<br>
     $\color{bf8641}{\text{ ⠀ ⠀ elvf³³²³⠀melchol⠀rluai}}$<br></th>
-    <th><img src="https://files.catbox.moe/87qqcd.gif" width="200" alt="me lol"></th>
+    <th><img src="https://files.catbox.moe/gox7d7.gif" width="200" alt="me lol"></th>
   </tr>
   <tr>
     <td><img src="https://files.catbox.moe/gox7d7.gif" width="200" alt="the other me"></td>
