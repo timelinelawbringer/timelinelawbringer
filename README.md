@@ -10,6 +10,7 @@
     <div align=center>
 <details>
 <summary>my yap corner</summary>
+  i stole this idea from my oomf @MIR4-HQ btw. theyre cool check their github out
 <details>
   <summary>typology talk</summary>
   i have lots of things i could talk about when it comes to typology but the main one i wanna talk about is my own type. i cant figure out if im e6 or e7. i cant figure out if im a si user or a ni user. i cant figure out if im 1v or 3v. i feel like everything at once and no im not e9. god save me. ive been interested in typology for years and i still cant find out my type. i asked my best friend for help and she said "youre e6 or e7". i hate this psuedoscience so much im losing my mind over it. anyways if you like typology go check out astrology i promise its just as fun as typology and is alot easier if you cant figure out your type like me. typology and astrology are 2 sides of the same coin ok dont hate on astrology (unless its pop astrology that waters it down to only the basic traits of the signs)
