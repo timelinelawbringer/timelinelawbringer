@@ -5,7 +5,7 @@
   <img src=https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=hqlidaygirl&theme=transparent&count=1&width=600&username=0&avatar=0&bg_color=00000001&text_color=c48242&accent_color=c01c11&loved_color=c01c11&logo_color=c01c11 width=450>
   </div>
   <div align=center>
-  <img src=https://imglink.cc/cdn/M3XnZZbSCc.png width=500
+  <img src=https://imglink.cc/cdn/7mvyQ_Gw9M.png width=500
     </div>
     <div align=center>
 <details>
