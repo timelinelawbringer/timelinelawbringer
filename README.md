@@ -20,7 +20,7 @@
 </details>
 <details>
   <summary>tbd talk</summary>
-  <img src=https://imglink.cc/cdn/8G7QZ_n5Vl.gif width=300>
+  <img src=https://imglink.cc/cdn/8G7QZ_n5Vl.gif width=300><br>
   these timetraveling cookies drive me INSANE they are my special interest. i love them so much and especially string gummy. i could talk about string gummy forever. his character is really relatable and interesting. the whole concept of different timelines in cookie run as a whole is interesting because what do you mean a cookie can be completely different in another timeline which was shown in string gummys story and also with croissant & timekeeper being the same person. like hello theres so much potential story-wise. i just wish the tbd as a whole was more popular and not just timekeeper & croissant (at least from what ive seen), theyre all beautiful characters i adore them alot. shoutout to old man (pain de campagne cookie) that grew onto me recently and has been on my mind for way too long. i wanna see more of pain de campagne and string gummy together. another shoutout to directorcroi for being one of my favorite designs in cookie run.
 </details>
 </div>
